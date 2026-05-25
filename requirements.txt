@@ -1,0 +1,7 @@
+ortools
+alns
+openpyxl
+pypdf
+pandas
+numpy
+tqdm

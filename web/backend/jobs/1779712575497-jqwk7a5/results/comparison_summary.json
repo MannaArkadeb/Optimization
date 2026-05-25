@@ -1,0 +1,58 @@
+{
+  "overall_best_solver": "ortools",
+  "wins_by_solver": {
+    "ortools": 1,
+    "alns": 0,
+    "greedy": 0
+  },
+  "cases": [
+    {
+      "test_case": "TestCase_USER.xlsx",
+      "best_solver": "ortools",
+      "criteria_order": [
+        "max assigned_pickups",
+        "max on_time_dropoffs",
+        "min optimized_cost",
+        "min optimized_employee_time_min"
+      ],
+      "solver_metrics": {
+        "ortools": {
+          "assigned_pickups": 8,
+          "on_time_dropoffs": 8,
+          "optimized_cost": 353.24,
+          "optimized_employee_time_min": 170.0,
+          "rank_key": [
+            8,
+            8,
+            -353.24,
+            -170.0
+          ]
+        },
+        "alns": {
+          "assigned_pickups": 8,
+          "on_time_dropoffs": 8,
+          "optimized_cost": 448.39,
+          "optimized_employee_time_min": 96.44,
+          "rank_key": [
+            8,
+            8,
+            -448.39,
+            -96.44
+          ]
+        },
+        "greedy": {
+          "assigned_pickups": 7,
+          "on_time_dropoffs": 7,
+          "optimized_cost": 459.13,
+          "optimized_employee_time_min": 115.74,
+          "rank_key": [
+            7,
+            7,
+            -459.13,
+            -115.74
+          ]
+        }
+      }
+    }
+  ]
+}

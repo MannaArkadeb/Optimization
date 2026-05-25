@@ -1,0 +1,195 @@
+[
+  {
+    "test_case": "TestCase_USER.xlsx",
+    "status": "optimal_or_feasible",
+    "employees": 8,
+    "vehicles": 3,
+    "total_baseline_cost": 3200.0,
+    "total_baseline_time_min": 425.0,
+    "optimized_cost": 353.24,
+    "optimized_employee_time_min": 170.0,
+    "optimized_route_time_min": 182,
+    "cost_savings": 2846.76,
+    "cost_savings_pct": 88.96,
+    "time_savings": 255.0,
+    "time_savings_pct": 60.0,
+    "dropped_employees": [],
+    "routes": [
+      {
+        "vehicle_id": "V01",
+        "category": "premium",
+        "capacity": 3,
+        "distance_km": 6.667,
+        "route_cost": 66.67,
+        "route_time_min": 49,
+        "stops": [
+          {
+            "node": "V01",
+            "kind": "vehicle_start",
+            "time_min": 493,
+            "load": 0
+          },
+          {
+            "node": "P_E02",
+            "kind": "pickup",
+            "time_min": 525,
+            "load": 0
+          },
+          {
+            "node": "P_E01",
+            "kind": "pickup",
+            "time_min": 527,
+            "load": 1
+          },
+          {
+            "node": "P_E06",
+            "kind": "pickup",
+            "time_min": 531,
+            "load": 2
+          },
+          {
+            "node": "D_E01",
+            "kind": "delivery",
+            "time_min": 539,
+            "load": 3
+          },
+          {
+            "node": "D_E06",
+            "kind": "delivery",
+            "time_min": 540,
+            "load": 2
+          },
+          {
+            "node": "D_E02",
+            "kind": "delivery",
+            "time_min": 541,
+            "load": 1
+          },
+          {
+            "node": "OFFICE_END",
+            "kind": "office_end",
+            "time_min": 542,
+            "load": 0
+          }
+        ]
+      },
+      {
+        "vehicle_id": "V02",
+        "category": "normal",
+        "capacity": 4,
+        "distance_km": 12.386,
+        "route_cost": 173.4,
+        "route_time_min": 92,
+        "stops": [
+          {
+            "node": "V02",
+            "kind": "vehicle_start",
+            "time_min": 524,
+            "load": 0
+          },
+          {
+            "node": "P_E05",
+            "kind": "pickup",
+            "time_min": 555,
+            "load": 0
+          },
+          {
+            "node": "P_E07",
+            "kind": "pickup",
+            "time_min": 570,
+            "load": 1
+          },
+          {
+            "node": "P_E08",
+            "kind": "pickup",
+            "time_min": 600,
+            "load": 2
+          },
+          {
+            "node": "P_E03",
+            "kind": "pickup",
+            "time_min": 606,
+            "load": 3
+          },
+          {
+            "node": "D_E03",
+            "kind": "delivery",
+            "time_min": 612,
+            "load": 4
+          },
+          {
+            "node": "D_E08",
+            "kind": "delivery",
+            "time_min": 613,
+            "load": 3
+          },
+          {
+            "node": "D_E07",
+            "kind": "delivery",
+            "time_min": 614,
+            "load": 2
+          },
+          {
+            "node": "D_E05",
+            "kind": "delivery",
+            "time_min": 615,
+            "load": 1
+          },
+          {
+            "node": "OFFICE_END",
+            "kind": "office_end",
+            "time_min": 616,
+            "load": 0
+          }
+        ]
+      },
+      {
+        "vehicle_id": "V03",
+        "category": "normal",
+        "capacity": 6,
+        "distance_km": 6.287,
+        "route_cost": 113.17,
+        "route_time_min": 41,
+        "stops": [
+          {
+            "node": "V03",
+            "kind": "vehicle_start",
+            "time_min": 480,
+            "load": 0
+          },
+          {
+            "node": "P_E04",
+            "kind": "pickup",
+            "time_min": 510,
+            "load": 0
+          },
+          {
+            "node": "D_E04",
+            "kind": "delivery",
+            "time_min": 520,
+            "load": 1
+          },
+          {
+            "node": "OFFICE_END",
+            "kind": "office_end",
+            "time_min": 521,
+            "load": 0
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "test_case_id": "TC_01",
+      "city": "Bengaluru",
+      "distance_method": "haversine",
+      "allow_external_maps": "true",
+      "priority_1_max_delay_min": 5.0,
+      "priority_2_max_delay_min": 10.0,
+      "priority_3_max_delay_min": 15.0,
+      "priority_4_max_delay_min": 20.0,
+      "priority_5_max_delay_min": 30.0,
+      "objective_cost_weight": 0.7,
+      "objective_time_weight": 0.3
+    }
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "overall_best_solver": "ortools",
+  "wins_by_solver": {
+    "ortools": 4,
+    "alns": 0,
+    "greedy": 0
+  },
+  "cases": [
+    {
+      "test_case": "TestCase_TC01.xlsx",
+      "total_employees": 8,
+      "best_solver": "ortools",
+      "best_metrics": {
+        "assigned_pickups": 8,
+        "on_time_dropoffs": 8,
+        "optimized_cost": 353.24,
+        "optimized_employee_time_min": 170.0
+      },
+      "criteria_order": [
+        "max assigned_pickups",
+        "max on_time_dropoffs",
+        "min optimized_cost",
+        "min optimized_employee_time_min"
+      ],
+      "solver_metrics": {
+        "ortools": {
+          "assigned_pickups": 8,
+          "on_time_dropoffs": 8,
+          "optimized_cost": 353.24,
+          "optimized_employee_time_min": 170.0,
+          "rank_key": [
+            8,
+            8,
+            -353.24,
+            -170.0
+          ]
+        },
+        "alns": {
+          "assigned_pickups": 8,
+          "on_time_dropoffs": 8,
+          "optimized_cost": 448.39,
+          "optimized_employee_time_min": 96.44,
+          "rank_key": [
+            8,
+            8,
+            -448.39,
+            -96.44
+          ]
+        },
+        "greedy": {
+          "assigned_pickups": 7,
+          "on_time_dropoffs": 7,
+          "optimized_cost": 459.13,
+          "optimized_employee_time_min": 115.74,
+          "rank_key": [
+            7,
+            7,
+            -459.13,
+            -115.74
+          ]
+        }
+      }
+    },
+    {
+      "test_case": "TestCase_TC02.xlsx",
+      "total_employees": 12,
+      "best_solver": "ortools",
+      "best_metrics": {
+        "assigned_pickups": 12,
+        "on_time_dropoffs": 12,
+        "optimized_cost": 402.03,
+        "optimized_employee_time_min": 228.0
+      },
+      "criteria_order": [
+        "max assigned_pickups",
+        "max on_time_dropoffs",
+        "min optimized_cost",
+        "min optimized_employee_time_min"
+      ],
+      "solver_metrics": {
+        "ortools": {
+          "assigned_pickups": 12,
+          "on_time_dropoffs": 12,
+          "optimized_cost": 402.03,
+          "optimized_employee_time_min": 228.0,
+          "rank_key": [
+            12,
+            12,
+            -402.03,
+            -228.0
+          ]
+        },
+        "alns": {
+          "assigned_pickups": 12,
+          "on_time_dropoffs": 12,
+          "optimized_cost": 469.86,
+          "optimized_employee_time_min": 142.93,
+          "rank_key": [
+            12,
+            12,
+            -469.86,
+            -142.93
+          ]
+        },
+        "greedy": {
+          "assigned_pickups": 10,
+          "on_time_dropoffs": 10,
+          "optimized_cost": 501.82,
+          "optimized_employee_time_min": 148.24,
+          "rank_key": [
+            10,
+            10,
+            -501.82,
+            -148.24
+          ]
+        }
+      }
+    },
+    {
+      "test_case": "TestCase_TC03.xlsx",
+      "total_employees": 15,
+      "best_solver": "ortools",
+      "best_metrics": {
+        "assigned_pickups": 15,
+        "on_time_dropoffs": 15,
+        "optimized_cost": 502.03,
+        "optimized_employee_time_min": 272.0
+      },
+      "criteria_order": [
+        "max assigned_pickups",
+        "max on_time_dropoffs",
+        "min optimized_cost",
+        "min optimized_employee_time_min"
+      ],
+      "solver_metrics": {
+        "ortools": {
+          "assigned_pickups": 15,
+          "on_time_dropoffs": 15,
+          "optimized_cost": 502.03,
+          "optimized_employee_time_min": 272.0,
+          "rank_key": [
+            15,
+            15,
+            -502.03,
+            -272.0
+          ]
+        },
+        "alns": {
+          "assigned_pickups": 15,
+          "on_time_dropoffs": 15,
+          "optimized_cost": 647.58,
+          "optimized_employee_time_min": 183.58,
+          "rank_key": [
+            15,
+            15,
+            -647.58,
+            -183.58
+          ]
+        },
+        "greedy": {
+          "assigned_pickups": 13,
+          "on_time_dropoffs": 13,
+          "optimized_cost": 803.64,
+          "optimized_employee_time_min": 252.18,
+          "rank_key": [
+            13,
+            13,
+            -803.64,
+            -252.18
+          ]
+        }
+      }
+    },
+    {
+      "test_case": "TestCase_TC04.xlsx",
+      "total_employees": 10,
+      "best_solver": "ortools",
+      "best_metrics": {
+        "assigned_pickups": 9,
+        "on_time_dropoffs": 9,
+        "optimized_cost": 303.01,
+        "optimized_employee_time_min": 141.0
+      },
+      "criteria_order": [
+        "max assigned_pickups",
+        "max on_time_dropoffs",
+        "min optimized_cost",
+        "min optimized_employee_time_min"
+      ],
+      "solver_metrics": {
+        "ortools": {
+          "assigned_pickups": 9,
+          "on_time_dropoffs": 9,
+          "optimized_cost": 303.01,
+          "optimized_employee_time_min": 141.0,
+          "rank_key": [
+            9,
+            9,
+            -303.01,
+            -141.0
+          ]
+        },
+        "alns": {
+          "assigned_pickups": 9,
+          "on_time_dropoffs": 9,
+          "optimized_cost": 421.1,
+          "optimized_employee_time_min": 107.88,
+          "rank_key": [
+            9,
+            9,
+            -421.1,
+            -107.88
+          ]
+        },
+        "greedy": {
+          "assigned_pickups": 9,
+          "on_time_dropoffs": 9,
+          "optimized_cost": 443.06,
+          "optimized_employee_time_min": 201.91,
+          "rank_key": [
+            9,
+            9,
+            -443.06,
+            -201.91
+          ]
+        }
+      }
+    }
+  ]
+}
